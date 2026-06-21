@@ -8,7 +8,20 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
+our:
+  very:
+    very:
+      very:
+        secret:
+          key: abcbdef
 logging:
   level:
     web: debug
     sql: debug
+
+#server:
+#  port: 8080
+#  ssl:
+#    key-store-type: PKCS12
+#    key-store: classpath:certificate.p12
+#    key-store-password: 1234
